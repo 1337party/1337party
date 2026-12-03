@@ -23,7 +23,7 @@ I'm a **Roblox Game Developer** with hands-on experience working across multiple
 - Passionate about building high-quality gameplay systems and experiences.
 - Always exploring new ideas and working on new projects.
 
-**Business Inquiries:** Feel free to reach out via DM.
+**Business Inquiries:** Feel free to reach out via Discord.
 
 ---
 
