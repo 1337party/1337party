@@ -15,12 +15,15 @@
 
 ## About Me
 
-Game developer specializing in Roblox
+I'm a **Roblox Game Developer** with hands-on experience working across multiple studios and contributing to projects with **5M+ total visits**.
 
-- Developer with hands-on project experience
-- Focused on clean, performant code
-- Always working on something new
-- Business inquiries → DM
+- Experienced Roblox developer with a strong background in game development.
+- Collaborated with multiple development studios.
+- Focused on writing clean, optimized, and maintainable code.
+- Passionate about building high-quality gameplay systems and experiences.
+- Always exploring new ideas and working on new projects.
+
+**Business Inquiries:** Feel free to reach out via Discord.
 
 ---
 
